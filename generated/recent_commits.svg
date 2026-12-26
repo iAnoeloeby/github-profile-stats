@@ -134,9 +134,9 @@
                 <div class="commit">
                     <span class="child-line"></span>
                     <div>
-                        <span class="commit-msg">feat(web-public/landing-page): add reusable animation configuration</span>
+                        <span class="commit-msg">feat(web-public/landing-page): add QuickAccess UI components</span>
                         <span class="meta">
-                            by iAnoeloeby &#8226; 24 Dec 2026, 19:06 UTC
+                            by iAnoeloeby &#8226; 25 Dec 2026, 12:17 UTC
                         </span>
                     </div>
                 </div>
@@ -151,9 +151,9 @@
                 <div class="commit">
                     <span class="child-line"></span>
                     <div>
-                        <span class="commit-msg">feat(web-public/landing-page): add landing hero motion configurations</span>
+                        <span class="commit-msg">feat(web-public/landing-page): add reusable animation configuration</span>
                         <span class="meta">
-                            by iAnoeloeby &#8226; 24 Dec 2026, 05:53 UTC
+                            by iAnoeloeby &#8226; 24 Dec 2026, 19:06 UTC
                         </span>
                     </div>
                 </div>
@@ -168,9 +168,9 @@
                 <div class="commit">
                     <span class="child-line"></span>
                     <div>
-                        <span class="commit-msg">feat (web-public/landing-page): add Motion deps.</span>
+                        <span class="commit-msg">feat(web-public/landing-page): add landing hero motion configurations</span>
                         <span class="meta">
-                            by iAnoeloeby &#8226; 23 Dec 2026, 17:37 UTC
+                            by iAnoeloeby &#8226; 24 Dec 2026, 05:53 UTC
                         </span>
                     </div>
                 </div>
